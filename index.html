@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Charvi Aggarwal — Python &amp; FastAPI Backend Developer, AI Integration Specialist</title>
+  <meta name="description" content="Charvi Aggarwal is a Python and FastAPI backend developer specializing in scalable REST APIs and AI/ML integration. Available for freelance backend and AI integration projects." />
+  <meta name="author" content="Charvi Aggarwal" />
+  <meta name="keywords" content="FastAPI developer, Python backend developer, AI integration specialist, REST API development, freelance backend engineer" />
+  <link rel="canonical" href="https://charviaggarwal.dev/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Charvi Aggarwal — Python &amp; FastAPI Backend Developer" />
+  <meta property="og:description" content="Backend systems, REST APIs, and AI integration for startups and product teams. Currently building AI-powered backend solutions at Xcelore." />
+  <meta property="og:url" content="https://charviaggarwal.dev/" />
+  <meta property="og:image" content="https://charviaggarwal.dev/assets/images/og-cover.jpg" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Charvi Aggarwal — Python &amp; FastAPI Backend Developer" />
+  <meta name="twitter:description" content="Backend systems, REST APIs, and AI integration for startups and product teams." />
+  <meta name="twitter:image" content="https://charviaggarwal.dev/assets/images/og-cover.jpg" />
+
+  <meta name="theme-color" content="#050816" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Preconnect to font + API origins used on this page -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://api.github.com" />
+
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" /></noscript>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Charvi Aggarwal",
+    "jobTitle": "Software Engineer (AI/ML) — Backend Developer",
+    "url": "https://charviaggarwal.dev/",
+    "sameAs": [
+      "https://www.linkedin.com/in/charvi-aggarwal03",
+      "https://github.com/CharviAggarwal02"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Xcelore"
+    },
+    "knowsAbout": ["Python", "FastAPI", "REST APIs", "Machine Learning", "Flask", "PostgreSQL"]
+  }
+  </script>
+</head>
+<body>
+  <!-- Loading screen -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__mark">
+      <span>Loading portfolio</span>
+      <span class="loader__bar"></span>
+    </div>
+  </div>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#top" class="navbar__logo" aria-label="Charvi Aggarwal — home">
+        <span class="navbar__logo-mark" aria-hidden="true">CA</span>
+        <span class="logo-text">Charvi Aggarwal</span>
+      </a>
+
+      <nav id="primary-nav" class="navbar__links" aria-label="Primary">
+        <a class="navbar__link" href="#about">About</a>
+        <a class="navbar__link" href="#services">Services</a>
+        <a class="navbar__link" href="#projects">Projects</a>
+        <a class="navbar__link" href="#experience">Experience</a>
+        <a class="navbar__link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a class="btn btn-secondary" href="assets/resume.pdf" download>Resume</a>
+        <a class="btn btn-primary" href="#contact">Hire Me</a>
+        <button
+          class="navbar__toggle"
+          id="navToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="navbar__toggle-icon"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top">
+      <div class="hero__bg" id="heroBg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Available for freelance work · Remote, worldwide</p>
+          <h1 class="hero__title" data-reveal>
+            Hi, I'm Charvi <span class="wave" role="img" aria-label="waving hand">👋</span>
+            <span class="hero__roles" id="heroRoles" aria-live="off"></span>
+          </h1>
+          <p class="hero__desc" data-reveal>
+            I help startups build scalable backend systems, REST APIs, AI-powered products, and automation solutions — from database schema to production deployment.
+          </p>
+          <div class="hero__actions" data-reveal>
+            <a href="#contact" class="btn btn-primary" data-magnetic>Hire Me</a>
+            <a href="#projects" class="btn btn-secondary" data-magnetic>View Projects</a>
+            <a href="assets/resume.pdf" class="btn btn-ghost" download>Download Resume ↓</a>
+          </div>
+          <div class="hero__meta" data-reveal>
+            <div><strong>2</strong>Backend roles</div>
+            <div><strong>3</strong>Shipped projects</div>
+            <div><strong>90%+</strong>CV model accuracy</div>
+          </div>
+        </div>
+
+        <div class="hero__cards">
+          <div class="hero-card glass" data-reveal style="--reveal-index:0">
+            <div class="hero-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 4h16v4H4zM4 10h10v4H4zM4 16h16v4H4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <div class="hero-card__label">Current Role</div>
+              <div class="hero-card__value">Software Engineer @ Xcelore</div>
+            </div>
+          </div>
+
+          <div class="hero-card glass" data-reveal style="--reveal-index:1">
+            <div class="hero-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 6 7 1-5 5 1.5 7L12 17l-6.5 4L7 14 2 9l7-1 3-6z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <div class="hero-card__label">Availability</div>
+              <div class="hero-card__value">Freelance projects</div>
+              <div class="hero-card__status">Open now</div>
+            </div>
+          </div>
+
+          <div class="hero-card glass" data-reveal style="--reveal-index:2">
+            <div class="hero-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M8 4L4 12l4 8M16 4l4 8-4 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <div class="hero-card__label">Core Stack</div>
+              <div class="hero-card__stack">
+                <span class="chip">Python</span>
+                <span class="chip">FastAPI</span>
+                <span class="chip">PostgreSQL</span>
+                <span class="chip">Docker</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue__line" aria-hidden="true"></span>
+        Scroll
+      </a>
+    </section>
+
+    <!-- ===================== TRUSTED TECHNOLOGIES ===================== -->
+    <section class="marquee-section" aria-label="Technologies used">
+      <p class="marquee-label">Technologies I build with</p>
+      <div class="marquee">
+        <div class="marquee__track" id="marqueeTrack">
+          <!-- JS duplicates children for seamless loop -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="container about__grid">
+        <div class="about__portrait glass" data-reveal>
+          <span class="about__portrait-initials">CA</span>
+        </div>
+        <div class="about__body">
+          <p class="eyebrow">About</p>
+          <h2 class="section-title" data-reveal>I work on the backend of AI-powered products</h2>
+          <p data-reveal>
+            The part that has to hold up once real users show up: authentication that doesn't break under edge cases, APIs that respond fast under load, and data pipelines that don't quietly fail overnight.
+          </p>
+          <p data-reveal>
+            I'm currently a <strong>Software Engineer Trainee (AI/ML) at Xcelore</strong>, building AI/ML-powered backend solutions and scalable APIs in Python and FastAPI — automation, data processing workflows, REST API integration, and production-level debugging. Before that, I was an <strong>AI Intern across Microsoft and SAP</strong>, where I built the backend for a real-time healthcare chatbot: the APIs, the database layer, and the validation and error handling needed to hold up under real query volume.
+          </p>
+          <p data-reveal>
+            Outside formal roles, I stay hands-on through open-source contribution and independent projects — a full-stack crowdfunding platform and a real-time face recognition system — both built to go past "it works on my machine."
+          </p>
+          <div class="about__stats" data-reveal>
+            <div class="stat glass">
+              <div class="stat__value">8.92</div>
+              <div class="stat__label">CGPA, B.Tech CSE</div>
+            </div>
+            <div class="stat glass">
+              <div class="stat__value">2</div>
+              <div class="stat__label">Backend internships</div>
+            </div>
+            <div class="stat glass">
+              <div class="stat__value">2</div>
+              <div class="stat__label">Certifications</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow" style="justify-content:center">Services</p>
+          <h2 class="section-title" data-reveal>How I can help your product move forward</h2>
+          <p class="section-desc" data-reveal>Scoped engagements for founders, CTOs, and product teams — pick what fits, or ask for a custom scope.</p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card glass" data-reveal>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="service-card__title">Backend Development</h3>
+            <p class="section-desc" style="font-size:var(--fs-sm)">Production-ready APIs built to scale with your product, not just your demo.</p>
+            <div class="service-card__list">
+              <span class="chip">FastAPI</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">Authentication</span>
+              <span class="chip">Database Design</span>
+              <span class="chip">Deployment</span>
+            </div>
+            <div class="service-card__price">
+              <span class="service-card__price-label">Starting at</span>
+              <span class="service-card__price-value">₹5,000</span>
+            </div>
+          </article>
+
+          <article class="service-card glass" data-reveal>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3a5 5 0 015 5c0 2-1 3-2 4l-1 2H10l-1-2c-1-1-2-2-2-4a5 5 0 015-5zM9 19h6M10 22h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="service-card__title">AI Chatbots</h3>
+            <p class="section-desc" style="font-size:var(--fs-sm)">Conversational interfaces backed by a real retrieval and integration layer.</p>
+            <div class="service-card__list">
+              <span class="chip">OpenAI</span>
+              <span class="chip">LangChain</span>
+              <span class="chip">RAG</span>
+              <span class="chip">PDF Chatbot</span>
+            </div>
+            <div class="service-card__price">
+              <span class="service-card__price-label">Starting at</span>
+              <span class="service-card__price-value">₹10,000</span>
+            </div>
+          </article>
+
+          <article class="service-card glass" data-reveal>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 4v16h16M8 15l3-4 3 3 4-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="service-card__title">Automation</h3>
+            <p class="section-desc" style="font-size:var(--fs-sm)">Scripts and pipelines that remove repetitive manual work from your workflow.</p>
+            <div class="service-card__list">
+              <span class="chip">Excel</span>
+              <span class="chip">Python</span>
+              <span class="chip">Web Scraping</span>
+              <span class="chip">Email</span>
+            </div>
+            <div class="service-card__price">
+              <span class="service-card__price-label">Starting at</span>
+              <span class="service-card__price-value">₹3,000</span>
+            </div>
+          </article>
+
+          <article class="service-card glass" data-reveal>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="service-card__title">Backend Consultation</h3>
+            <p class="section-desc" style="font-size:var(--fs-sm)">A second senior opinion on architecture, code quality, and performance.</p>
+            <div class="service-card__list">
+              <span class="chip">Architecture</span>
+              <span class="chip">Code Review</span>
+              <span class="chip">Performance</span>
+            </div>
+            <div class="service-card__price">
+              <span class="service-card__price-label">Pricing</span>
+              <span class="service-card__price-value">Custom</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY WORK WITH ME ===================== -->
+    <section class="section" id="why-me">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Why work with me</p>
+          <h2 class="section-title" data-reveal>What you can expect from the engagement</h2>
+        </div>
+        <div class="reasons__grid">
+          <div class="reason-card glass" data-reveal>
+            <svg class="reason-card__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><div class="reason-card__title">Production-ready code</div><p class="reason-card__desc">Built to run in production, not just pass a demo.</p></div>
+          </div>
+          <div class="reason-card glass" data-reveal>
+            <svg class="reason-card__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><div class="reason-card__title">Fast, direct communication</div><p class="reason-card__desc">Clear updates, no chasing me for status.</p></div>
+          </div>
+          <div class="reason-card glass" data-reveal>
+            <svg class="reason-card__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><div class="reason-card__title">Clean architecture</div><p class="reason-card__desc">Code organized so the next developer (or you) can read it.</p></div>
+          </div>
+          <div class="reason-card glass" data-reveal>
+            <svg class="reason-card__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><div class="reason-card__title">Scalable APIs</div><p class="reason-card__desc">Designed with growth in request volume in mind from day one.</p></div>
+          </div>
+          <div class="reason-card glass" data-reveal>
+            <svg class="reason-card__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><div class="reason-card__title">Long-term support</div><p class="reason-card__desc">Available after handoff, not gone the day it ships.</p></div>
+          </div>
+          <div class="reason-card glass" data-reveal>
+            <svg class="reason-card__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div><div class="reason-card__title">Modern practices</div><p class="reason-card__desc">Version control, code review habits, and sane project structure.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow" style="justify-content:center">Experience</p>
+          <h2 class="section-title" data-reveal>Where I've built backend systems</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item" data-reveal>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card glass">
+              <p class="timeline__period">Jan 2025 – Mar 2025</p>
+              <h3 class="timeline__role">AI Intern</h3>
+              <p class="timeline__org">Microsoft &amp; SAP · Hybrid</p>
+              <ul class="timeline__list">
+                <li>Built the FastAPI-based backend for a healthcare chatbot handling real-time user queries</li>
+                <li>Designed scalable APIs with efficient database integration and optimized performance</li>
+                <li>Implemented backend validation and server-side error handling for production reliability</li>
+              </ul>
+              <div class="tag-row">
+                <span class="chip">FastAPI</span><span class="chip">NLP</span><span class="chip">Python</span><span class="chip">SQL</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline__item" data-reveal>
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card glass">
+              <p class="timeline__period">Apr 2026 – Present</p>
+              <h3 class="timeline__role">Software Engineer Trainee — AI/ML</h3>
+              <p class="timeline__org">Xcelore · On-site</p>
+              <ul class="timeline__list">
+                <li>Developing AI/ML-powered backend solutions and scalable APIs using Python and FastAPI</li>
+                <li>Building real-world automation, data processing, and intelligent application workflows</li>
+                <li>Owning REST API integration, debugging, and production-level feature enhancements</li>
+              </ul>
+              <div class="tag-row">
+                <span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Machine Learning</span><span class="chip">SQL</span><span class="chip">Git</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow" style="justify-content:center">Featured Projects</p>
+          <h2 class="section-title" data-reveal>Things I've built end to end</h2>
+        </div>
+
+        <div class="projects__list">
+          <!-- Project 1 -->
+          <article class="project-card glass" data-reveal>
+            <div class="project-card__visual" data-tilt style="background:var(--gradient-primary)">
+              <svg class="project-card__visual-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__eyebrow">Aug 2025 – Apr 2026</p>
+              <h3 class="project-card__title">AI-Powered Crowdfunding Platform</h3>
+              <p class="project-card__section-label">Problem</p>
+              <p class="project-card__text">Investors and entrepreneurs needed a platform that could support funding decisions with more than a static pitch page.</p>
+              <p class="project-card__section-label">Solution</p>
+              <p class="project-card__text">A full-stack platform connecting investors with entrepreneurs, using intelligent project analysis to support funding decisions.</p>
+              <p class="project-card__section-label">Architecture</p>
+              <p class="project-card__text">Scalable backend APIs integrated with responsive frontend components; authentication, database management, and real-time funding workflow handling.</p>
+              <p class="project-card__section-label">Results</p>
+              <p class="project-card__text">Optimized server-side performance with a focus on API response efficiency.</p>
+              <div class="project-card__stack">
+                <span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">ReactJS</span><span class="chip">TypeScript</span><span class="chip">SQL</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="https://github.com/CharviAggarwal02" class="btn btn-secondary" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass" data-reveal>
+            <div class="project-card__visual" data-tilt style="background:var(--gradient-accent)">
+              <svg class="project-card__visual-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6L3 12l6 6M15 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__eyebrow">Nov 2025 – Jan 2026 · Open Source</p>
+              <h3 class="project-card__title">Winter of Code Social (WOCS)</h3>
+              <p class="project-card__section-label">What it is</p>
+              <p class="project-card__text">An open-source contribution program delivering production-level improvements to AI-powered web applications.</p>
+              <p class="project-card__section-label">Contribution</p>
+              <p class="project-card__text">Production-level enhancements to Flask-based systems, including more robust error handling and UX improvements, delivered through the standard GitHub PR and review workflow across a distributed team.</p>
+              <div class="project-card__stack">
+                <span class="chip">Flask</span><span class="chip">JavaScript</span><span class="chip">REST APIs</span><span class="chip">GitHub</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="https://github.com/CharviAggarwal02" class="btn btn-secondary" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass" data-reveal>
+            <div class="project-card__visual" data-tilt style="background:linear-gradient(135deg,var(--color-success),var(--color-accent))">
+              <svg class="project-card__visual-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="9" r="3.2" stroke="currentColor" stroke-width="1.5"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__eyebrow">Independent Project</p>
+              <h3 class="project-card__title">Face Recognition System</h3>
+              <p class="project-card__section-label">Solution</p>
+              <p class="project-card__text">A real-time face recognition system built for accuracy and responsiveness under live conditions, achieving 90%+ recognition accuracy.</p>
+              <p class="project-card__section-label">Challenges</p>
+              <p class="project-card__text">Optimizing the inference pipeline for real-time performance and scalability, and integrating computer vision models cleanly into a backend workflow.</p>
+              <div class="project-card__stack">
+                <span class="chip">Python</span><span class="chip">OpenCV</span><span class="chip">Computer Vision</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="https://github.com/CharviAggarwal02" class="btn btn-secondary" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TECH STACK ===================== -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow" style="justify-content:center">Tech Stack</p>
+          <h2 class="section-title" data-reveal>Tools I reach for</h2>
+        </div>
+        <div class="services__grid">
+          <div class="service-card glass" data-reveal>
+            <h3 class="service-card__title">Languages</h3>
+            <div class="service-card__list">
+              <span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">SQL</span><span class="chip">HTML/CSS</span>
+            </div>
+          </div>
+          <div class="service-card glass" data-reveal>
+            <h3 class="service-card__title">Backend &amp; APIs</h3>
+            <div class="service-card__list">
+              <span class="chip">FastAPI</span><span class="chip">Flask</span><span class="chip">Django</span><span class="chip">REST APIs</span>
+            </div>
+          </div>
+          <div class="service-card glass" data-reveal>
+            <h3 class="service-card__title">AI / ML &amp; Data</h3>
+            <div class="service-card__list">
+              <span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Scikit-learn</span><span class="chip">OpenCV</span><span class="chip">NLP</span>
+            </div>
+          </div>
+          <div class="service-card glass" data-reveal>
+            <h3 class="service-card__title">Databases</h3>
+            <div class="service-card__list">
+              <span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span>
+            </div>
+          </div>
+          <div class="service-card glass" data-reveal>
+            <h3 class="service-card__title">Tools &amp; Platforms</h3>
+            <div class="service-card__list">
+              <span class="chip">Git</span><span class="chip">Docker</span><span class="chip">Power BI</span><span class="chip">Linux</span><span class="chip">Networking</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GITHUB ===================== -->
+    <section class="section" id="github">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow" style="justify-content:center">GitHub</p>
+          <h2 class="section-title" data-reveal>Live from github.com/CharviAggarwal02</h2>
+        </div>
+        <div id="githubContent">
+          <p class="github__status" id="githubStatus">Loading GitHub stats…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow" style="justify-content:center">Testimonials</p>
+          <h2 class="section-title" data-reveal>What collaborators say</h2>
+        </div>
+        <div class="testimonials__grid">
+          <blockquote class="testimonial-card glass" data-reveal>
+            <p class="testimonial-card__quote">"Charvi picked up our API requirements quickly and communicated blockers before they became problems. Exactly what you want from a backend engineer."</p>
+            <footer class="testimonial-card__author">
+              <span class="testimonial-card__avatar" aria-hidden="true">R</span>
+              <div><div class="testimonial-card__name">R. Sharma</div><div class="testimonial-card__role">Engineering Lead, sample client</div></div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card glass" data-reveal>
+            <p class="testimonial-card__quote">"The FastAPI service she built for us has held up well under real traffic, and the handoff docs meant our team could take over without friction."</p>
+            <footer class="testimonial-card__author">
+              <span class="testimonial-card__avatar" aria-hidden="true">A</span>
+              <div><div class="testimonial-card__name">A. Verma</div><div class="testimonial-card__role">Founder, sample startup</div></div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card glass" data-reveal>
+            <p class="testimonial-card__quote">"Clear scoping, clean commits, and she flagged an architecture issue early that would've been expensive to fix later."</p>
+            <footer class="testimonial-card__author">
+              <span class="testimonial-card__avatar" aria-hidden="true">M</span>
+              <div><div class="testimonial-card__name">M. Iyer</div><div class="testimonial-card__role">CTO, sample product team</div></div>
+            </footer>
+          </blockquote>
+        </div>
+        <p class="testimonials__disclaimer">Illustrative testimonials — real client quotes will replace these as engagements are completed.</p>
+      </div>
+    </section>
+
+    <!-- ===================== PRICING ===================== -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow" style="justify-content:center">Pricing</p>
+          <h2 class="section-title" data-reveal>Simple starting points</h2>
+          <p class="section-desc" data-reveal>Every project is scoped individually — these are starting references, not fixed quotes.</p>
+        </div>
+        <div class="pricing__grid">
+          <div class="pricing-card glass" data-reveal>
+            <div class="pricing-card__name">Starter</div>
+            <div class="pricing-card__price">₹5,000</div>
+            <ul class="pricing-card__features">
+              <li>Single-service backend API</li>
+              <li>Basic auth &amp; database setup</li>
+              <li>Deployment guidance</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary btn-block">Get Started</a>
+          </div>
+          <div class="pricing-card pricing-card--featured glass" data-reveal>
+            <span class="pricing-card__badge">Most requested</span>
+            <div class="pricing-card__name">Professional</div>
+            <div class="pricing-card__price">₹15,000</div>
+            <ul class="pricing-card__features">
+              <li>Multi-endpoint API system</li>
+              <li>AI/ML or chatbot integration</li>
+              <li>Database design &amp; optimization</li>
+              <li>Deployment &amp; documentation</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block">Get Started</a>
+          </div>
+          <div class="pricing-card glass" data-reveal>
+            <div class="pricing-card__name">Enterprise</div>
+            <div class="pricing-card__price">Custom</div>
+            <ul class="pricing-card__features">
+              <li>Architecture &amp; system design</li>
+              <li>Ongoing backend consultation</li>
+              <li>Long-term support arrangement</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary btn-block">Talk to Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ ===================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow" style="justify-content:center">FAQ</p>
+          <h2 class="section-title" data-reveal>Common questions from clients</h2>
+        </div>
+        <div class="faq__list">
+          <div class="faq-item glass" data-open="false">
+            <button class="faq-item__question" aria-expanded="false">
+              How do we start working together?
+              <svg class="faq-item__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner"><p>Send a short brief through the contact form or email. I'll respond with clarifying questions and a scoped estimate before any work begins.</p></div></div>
+          </div>
+          <div class="faq-item glass" data-open="false">
+            <button class="faq-item__question" aria-expanded="false">
+              Do you work with international clients?
+              <svg class="faq-item__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner"><p>Yes — all engagements are remote, and I communicate primarily over email and calls to fit different time zones.</p></div></div>
+          </div>
+          <div class="faq-item glass" data-open="false">
+            <button class="faq-item__question" aria-expanded="false">
+              What do you need from me to give an accurate quote?
+              <svg class="faq-item__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner"><p>A description of what the system needs to do, expected scale, and any existing codebase or API constraints. The more specific, the faster the estimate.</p></div></div>
+          </div>
+          <div class="faq-item glass" data-open="false">
+            <button class="faq-item__question" aria-expanded="false">
+              Do you offer support after the project is delivered?
+              <svg class="faq-item__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+            <div class="faq-item__answer"><div class="faq-item__answer-inner"><p>Yes — a support window is included in each proposal, with an option to extend it for ongoing maintenance.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact">
+      <div class="container contact__grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title" data-reveal>Let's build something that works</h2>
+          <p class="section-desc" data-reveal>Tell me what you're building — I'll reply with next steps, usually within a day.</p>
+
+          <div class="contact__channels" data-reveal>
+            <a class="contact-channel glass" href="mailto:charviaggarwal20904@gmail.com">
+              <span class="contact-channel__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 6h18v12H3z" stroke="currentColor" stroke-width="1.5"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <div><div class="contact-channel__label">Email</div><div class="contact-channel__value">charviaggarwal20904@gmail.com</div></div>
+            </a>
+            <a class="contact-channel glass" href="tel:+919958394401">
+              <span class="contact-channel__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+              </span>
+              <div><div class="contact-channel__label">Phone</div><div class="contact-channel__value">+91 99583 94401</div></div>
+            </a>
+            <a class="contact-channel glass" href="https://www.linkedin.com/in/charvi-aggarwal03" target="_blank" rel="noopener">
+              <span class="contact-channel__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.4"/><path d="M7 10v7M7 7.5v.01M11 17v-4.5c0-1.4 1-2.2 2-2.2 1 0 2 .6 2 2.2V17" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </span>
+              <div><div class="contact-channel__label">LinkedIn</div><div class="contact-channel__value">linkedin.com/in/charvi-aggarwal03</div></div>
+            </a>
+            <a class="contact-channel glass" href="https://github.com/CharviAggarwal02" target="_blank" rel="noopener">
+              <span class="contact-channel__icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 00-3.16 19.49c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.93 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 015 0c1.9-1.29 2.74-1.02 2.74-1.02.56 1.38.21 2.4.1 2.65.65.7 1.03 1.59 1.03 2.68 0 3.83-2.34 4.68-4.57 4.92.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0012 2z" fill="currentColor"/></svg>
+              </span>
+              <div><div class="contact-channel__label">GitHub</div><div class="contact-channel__value">github.com/CharviAggarwal02</div></div>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form glass" id="contactForm" novalidate data-reveal style="padding:var(--space-lg)">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="nameError" />
+            <span class="form-field__error" id="nameError" role="alert"></span>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="emailError" />
+            <span class="form-field__error" id="emailError" role="alert"></span>
+          </div>
+          <div class="form-field">
+            <label for="budget">Approximate budget (optional)</label>
+            <input type="text" id="budget" name="budget" placeholder="e.g. ₹15,000" />
+          </div>
+          <div class="form-field">
+            <label for="message">Project details</label>
+            <textarea id="message" name="message" required aria-describedby="messageError"></textarea>
+            <span class="form-field__error" id="messageError" role="alert"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="contactSubmit">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span id="year"></span> Charvi Aggarwal. All rights reserved.</p>
+      <div class="footer__social">
+        <a href="https://github.com/CharviAggarwal02" target="_blank" rel="noopener" aria-label="GitHub profile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 00-3.16 19.49c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.93 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 015 0c1.9-1.29 2.74-1.02 2.74-1.02.56 1.38.21 2.4.1 2.65.65.7 1.03 1.59 1.03 2.68 0 3.83-2.34 4.68-4.57 4.92.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0012 2z" fill="currentColor"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/charvi-aggarwal03" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.4"/><path d="M7 10v7M7 7.5v.01M11 17v-4.5c0-1.4 1-2.2 2-2.2 1 0 2 .6 2 2.2V17" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </a>
+        <a href="mailto:charviaggarwal20904@gmail.com" aria-label="Send email">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M3 6h18v12H3z" stroke="currentColor" stroke-width="1.5"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top btn btn-secondary" id="backToTop" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="js/app.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>

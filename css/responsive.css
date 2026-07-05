@@ -1,0 +1,203 @@
+/* =========================================================================
+   Responsive overrides. Base styles in style.css are already fluid
+   (clamp() typography, auto-fit grids); this file handles structural
+   breakpoint changes: nav collapse, grid re-stacking, spacing reduction.
+   ========================================================================= */
+
+/* -------------------------------------------------------------------------
+   ≤ 1024px — tablet
+   ------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__cards {
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: var(--space-lg);
+  }
+
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about__portrait {
+    max-width: 360px;
+    aspect-ratio: 1;
+    margin-inline: auto;
+  }
+
+  .contact__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .github__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* -------------------------------------------------------------------------
+   ≤ 860px — nav collapse
+   ------------------------------------------------------------------------- */
+@media (max-width: 860px) {
+  .navbar__toggle {
+    display: inline-flex;
+  }
+
+  .navbar__links {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    background: rgba(5, 8, 22, 0.98);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--color-border);
+    max-height: calc(100vh - var(--header-height));
+    overflow-y: auto;
+    transform: translateY(-8px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity var(--duration-base) var(--ease-out),
+      transform var(--duration-base) var(--ease-out), visibility var(--duration-base);
+    padding: var(--space-sm) var(--space-md) var(--space-lg);
+  }
+
+  .navbar__links.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .navbar__link {
+    padding-block: var(--space-sm);
+    border-bottom: 1px solid var(--color-border);
+    font-size: var(--fs-md);
+  }
+
+  .navbar__link::after {
+    display: none;
+  }
+
+  .navbar__actions .btn-secondary {
+    display: none;
+  }
+
+  .hero__cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .project-card {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card:nth-child(even) .project-card__visual {
+    order: 0;
+  }
+
+  .github__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   ≤ 640px — mobile
+   ------------------------------------------------------------------------- */
+@media (max-width: 640px) {
+  :root {
+    --header-height: 64px;
+  }
+
+  .section {
+    padding-block: var(--space-2xl);
+  }
+
+  .container {
+    padding-inline: var(--space-sm);
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .hero__cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__meta {
+    flex-wrap: wrap;
+    row-gap: var(--space-sm);
+  }
+
+  .about__stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .services__grid,
+  .reasons__grid,
+  .testimonials__grid,
+  .pricing__grid,
+  .github__repos {
+    grid-template-columns: 1fr;
+  }
+
+  .github__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    max-width: none;
+  }
+
+  .timeline::before {
+    left: 14px;
+  }
+
+  .timeline__item {
+    padding-left: 44px;
+  }
+
+  .timeline__dot {
+    left: 5px;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .back-to-top {
+    right: var(--space-sm);
+    bottom: var(--space-sm);
+  }
+}
+
+/* -------------------------------------------------------------------------
+   ≤ 400px — very small devices
+   ------------------------------------------------------------------------- */
+@media (max-width: 400px) {
+  .hero__title {
+    font-size: var(--fs-2xl);
+  }
+
+  .navbar__logo span.logo-text {
+    display: none;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Landscape phones with short viewport height
+   ------------------------------------------------------------------------- */
+@media (max-height: 480px) and (orientation: landscape) {
+  .hero {
+    min-height: initial;
+    padding-block: calc(var(--header-height) + var(--space-lg)) var(--space-lg);
+  }
+}
